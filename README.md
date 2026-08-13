@@ -1,2 +1,2 @@
-# Rishi-genix by-rajveer
-My first ever repo !!!
+# Rishi-genix 
+My first ever repo !!! by Rajveer
